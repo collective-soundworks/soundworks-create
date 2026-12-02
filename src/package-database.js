@@ -39,17 +39,17 @@ const plugins = {
 };
 
 const libraries = {
+  'node-web-audio-api': {
+    doc: 'https://github.com/ircam-ismm/node-web-audio-api',
+  },
   '@ircam/sc-components': {
     doc: 'https://ircam-ismm.github.io/sc-components/',
-  },
-  '@ircam/sc-scheduling': {
-    doc: 'https://github.com/ircam-ismm/sc-scheduling',
   },
   '@ircam/sc-utils': {
     doc: 'https://github.com/ircam-ismm/sc-utils',
   },
-  'node-web-audio-api': {
-    doc: 'https://github.com/ircam-ismm/node-web-audio-api',
+  '@ircam/sc-scheduling': {
+    doc: 'https://github.com/ircam-ismm/sc-scheduling',
   },
 };
 
