@@ -1,7 +1,6 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
 import path from 'node:path';
-import chalk from 'chalk';
 
 import {
   getTargetDirectory,
@@ -17,6 +16,7 @@ import {
 } from './src/lib/filemap.js';
 import {
   header,
+  title,
   warn,
   blankLine,
   info,
@@ -76,14 +76,14 @@ launchWizardInit(targetWorkingDir, 'soundworks --init');
 // --------------------------------------------------------
 success('Your project is ready!');
 blankLine();
-info('next steps:');
+title('next steps:');
 
 const relative = path.relative(process.cwd(), targetWorkingDir);
 let i = 1;
 
 if (relative !== '') {
-  console.log(`  ${i++}: ${chalk.cyan(`cd ${relative}`)}`);
+  info(`${i++}: cd ${relative}`);
 }
 
-console.log(`  ${i++}: ${chalk.cyan('git init && git add -A && git commit -m "first commit"')} (optional)`);
-console.log(`  ${i++}: ${chalk.cyan('npm run dev')}`);
+info(`${i++}: git init && git add -A && git commit -m "first commit" (optional)`);
+info(`${i++}: npm run dev`);

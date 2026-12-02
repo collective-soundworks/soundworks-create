@@ -23,6 +23,10 @@ export function warn(msg) {
   console.log(styleText('yellow', `+ ${msg}`));
 }
 
+export function error(msg) {
+  console.log(styleText('red', `+ ${msg}`));
+}
+
 export function info(msg, indent = 0) {
   const prefix = Array(indent).fill(' ').join('');
   console.log(`${prefix}- ${msg}`);
